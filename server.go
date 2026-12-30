@@ -101,8 +101,12 @@ func main() {
 	http.HandleFunc("/logs/download", handleDownload)
 	http.HandleFunc("/logs/clear", handleClear)
 
-	log.Println("Listening on :8080")
-	log.Fatal(http.ListenAndServe(":8080", nil))
+	port := os.Getenv("PORT")
+	if port == "" {
+		port = "8080"
+	}
+	log.Printf("Listening on :%s", port)
+	log.Fatal(http.ListenAndServe(":"+port, nil))
 }
 
 func handleHealth(w http.ResponseWriter, r *http.Request) {
