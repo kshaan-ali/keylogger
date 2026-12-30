@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/res/merged/debug/mipmap-xxhdpi/ic_launcher.png",
+        "source": "/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/res/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/res/merged/debug/mipmap-xxhdpi/ic_launcher_round.png",
+        "source": "/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png"
+    }
+]

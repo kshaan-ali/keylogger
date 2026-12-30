@@ -1,0 +1,4 @@
+#Wed Dec 30 23:46:58 IST 2026
+base.0=/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/transforms/dex/release/folders/1000/1f/main
+renamed.0=classes.dex
+file.0=/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/transforms/dex/release/folders/1000/1f/main/classes.dex

@@ -1,0 +1,117 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:2:1-36:12
+	package
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:3:5-41
+		INJECTED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml
+		INJECTED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml
+		INJECTED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:2:11-69
+	android:versionCode
+		INJECTED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml
+		INJECTED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml
+uses-permission#android.permission.INTERNET
+ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:5:3-64
+	android:name
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:5:20-62
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:6:3-78
+	android:name
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:6:20-76
+application
+ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:9:5-34:19
+MERGED from [com.android.support:appcompat-v7:25.3.1] /home/shaan-ali/.android/build-cache/02dcdc1b315670f5d3c3f43dd01bdf7ee3e38f25/output/AndroidManifest.xml:29:5-20
+MERGED from [com.android.support:support-v4:25.3.1] /home/shaan-ali/.android/build-cache/342c51a3bc34b58be1e0784f113d9f3156cc5611/output/AndroidManifest.xml:29:5-20
+MERGED from [com.android.support:support-fragment:25.3.1] /home/shaan-ali/.android/build-cache/78f57305b65954def5b525db0e8913e349e47b4f/output/AndroidManifest.xml:29:5-20
+MERGED from [com.android.support:support-media-compat:25.3.1] /home/shaan-ali/.android/build-cache/3c555c14b1101d5bc05af6aa74da98af75340c8d/output/AndroidManifest.xml:29:5-20
+MERGED from [com.android.support:support-core-ui:25.3.1] /home/shaan-ali/.android/build-cache/6e15109aa275fcba76faf40c42f06f8b005dda8e/output/AndroidManifest.xml:29:5-20
+MERGED from [com.android.support:support-core-utils:25.3.1] /home/shaan-ali/.android/build-cache/5a121a2fc531194b41c59f521f9d1dd605fd6c87/output/AndroidManifest.xml:29:5-20
+MERGED from [com.android.support:animated-vector-drawable:25.3.1] /home/shaan-ali/.android/build-cache/6162bbd327d177c78e75aa61dc7807a5899aba2a/output/AndroidManifest.xml:26:5-20
+MERGED from [com.android.support:support-vector-drawable:25.3.1] /home/shaan-ali/.android/build-cache/d3beb72a42a16adfff86c687d777435e545baa63/output/AndroidManifest.xml:26:5-20
+MERGED from [com.android.support:support-compat:25.3.1] /home/shaan-ali/.android/build-cache/203096d4961038a015bc9b7c40a44b3ee501e16e/output/AndroidManifest.xml:29:5-20
+MERGED from [com.android.support.constraint:constraint-layout:1.0.2] /home/shaan-ali/.android/build-cache/3288947e8eaa585bbd8bc614519b702a2b8349be/output/AndroidManifest.xml:9:5-20
+	android:label
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:12:9-41
+	android:supportsRtl
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:14:9-35
+	android:roundIcon
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:13:9-54
+	android:allowBackup
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:10:9-35
+	android:icon
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:11:9-43
+	android:theme
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:16:9-40
+	android:usesCleartextTraffic
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:15:3-38
+activity#com.bshu2.androidkeylogger.MainActivity
+ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:17:9-23:20
+	android:name
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:17:19-47
+intent-filter#android.intent.action.MAIN+android.intent.category.LAUNCHER
+ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:18:13-22:29
+action#android.intent.action.MAIN
+ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:19:17-69
+	android:name
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:19:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:21:17-77
+	android:name
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:21:27-74
+service#com.bshu2.androidkeylogger.Keylogger
+ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:24:9-33:19
+	android:label
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:26:13-64
+	android:permission
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:25:13-79
+	android:name
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:24:18-43
+intent-filter#android.accessibilityservice.AccessibilityService
+ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:27:13-29:29
+action#android.accessibilityservice.AccessibilityService
+ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:28:17-92
+	android:name
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:28:25-89
+meta-data#android.accessibilityservice
+ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:30:13-32:72
+	android:resource
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:32:17-69
+	android:name
+		ADDED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml:31:17-60
+uses-sdk
+INJECTED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+MERGED from [com.android.support:appcompat-v7:25.3.1] /home/shaan-ali/.android/build-cache/02dcdc1b315670f5d3c3f43dd01bdf7ee3e38f25/output/AndroidManifest.xml:21:5-23:78
+MERGED from [com.android.support:support-v4:25.3.1] /home/shaan-ali/.android/build-cache/342c51a3bc34b58be1e0784f113d9f3156cc5611/output/AndroidManifest.xml:21:5-23:54
+MERGED from [com.android.support:support-fragment:25.3.1] /home/shaan-ali/.android/build-cache/78f57305b65954def5b525db0e8913e349e47b4f/output/AndroidManifest.xml:21:5-23:60
+MERGED from [com.android.support:support-media-compat:25.3.1] /home/shaan-ali/.android/build-cache/3c555c14b1101d5bc05af6aa74da98af75340c8d/output/AndroidManifest.xml:21:5-23:63
+MERGED from [com.android.support:support-core-ui:25.3.1] /home/shaan-ali/.android/build-cache/6e15109aa275fcba76faf40c42f06f8b005dda8e/output/AndroidManifest.xml:21:5-23:58
+MERGED from [com.android.support:support-core-utils:25.3.1] /home/shaan-ali/.android/build-cache/5a121a2fc531194b41c59f521f9d1dd605fd6c87/output/AndroidManifest.xml:21:5-23:61
+MERGED from [com.android.support:animated-vector-drawable:25.3.1] /home/shaan-ali/.android/build-cache/6162bbd327d177c78e75aa61dc7807a5899aba2a/output/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-vector-drawable:25.3.1] /home/shaan-ali/.android/build-cache/d3beb72a42a16adfff86c687d777435e545baa63/output/AndroidManifest.xml:20:5-43
+MERGED from [com.android.support:support-compat:25.3.1] /home/shaan-ali/.android/build-cache/203096d4961038a015bc9b7c40a44b3ee501e16e/output/AndroidManifest.xml:21:5-23:58
+MERGED from [com.android.support.constraint:constraint-layout:1.0.2] /home/shaan-ali/.android/build-cache/3288947e8eaa585bbd8bc614519b702a2b8349be/output/AndroidManifest.xml:5:5-7:41
+	tools:overrideLibrary
+		ADDED from [com.android.support:appcompat-v7:25.3.1] /home/shaan-ali/.android/build-cache/02dcdc1b315670f5d3c3f43dd01bdf7ee3e38f25/output/AndroidManifest.xml:23:9-75
+	android:targetSdkVersion
+		INJECTED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml
+		INJECTED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml
+		INJECTED from /home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/src/main/AndroidManifest.xml
+meta-data#android.support.VERSION
+ADDED from [com.android.support:appcompat-v7:25.3.1] /home/shaan-ali/.android/build-cache/02dcdc1b315670f5d3c3f43dd01bdf7ee3e38f25/output/AndroidManifest.xml:25:5-27:34
+MERGED from [com.android.support:support-v4:25.3.1] /home/shaan-ali/.android/build-cache/342c51a3bc34b58be1e0784f113d9f3156cc5611/output/AndroidManifest.xml:25:5-27:34
+MERGED from [com.android.support:support-fragment:25.3.1] /home/shaan-ali/.android/build-cache/78f57305b65954def5b525db0e8913e349e47b4f/output/AndroidManifest.xml:25:5-27:34
+MERGED from [com.android.support:support-media-compat:25.3.1] /home/shaan-ali/.android/build-cache/3c555c14b1101d5bc05af6aa74da98af75340c8d/output/AndroidManifest.xml:25:5-27:34
+MERGED from [com.android.support:support-core-ui:25.3.1] /home/shaan-ali/.android/build-cache/6e15109aa275fcba76faf40c42f06f8b005dda8e/output/AndroidManifest.xml:25:5-27:34
+MERGED from [com.android.support:support-core-utils:25.3.1] /home/shaan-ali/.android/build-cache/5a121a2fc531194b41c59f521f9d1dd605fd6c87/output/AndroidManifest.xml:25:5-27:34
+MERGED from [com.android.support:animated-vector-drawable:25.3.1] /home/shaan-ali/.android/build-cache/6162bbd327d177c78e75aa61dc7807a5899aba2a/output/AndroidManifest.xml:22:5-24:34
+MERGED from [com.android.support:support-vector-drawable:25.3.1] /home/shaan-ali/.android/build-cache/d3beb72a42a16adfff86c687d777435e545baa63/output/AndroidManifest.xml:22:5-24:34
+MERGED from [com.android.support:support-compat:25.3.1] /home/shaan-ali/.android/build-cache/203096d4961038a015bc9b7c40a44b3ee501e16e/output/AndroidManifest.xml:25:5-27:34
+	android:value
+		ADDED from [com.android.support:appcompat-v7:25.3.1] /home/shaan-ali/.android/build-cache/02dcdc1b315670f5d3c3f43dd01bdf7ee3e38f25/output/AndroidManifest.xml:27:9-31
+	android:name
+		ADDED from [com.android.support:appcompat-v7:25.3.1] /home/shaan-ali/.android/build-cache/02dcdc1b315670f5d3c3f43dd01bdf7ee3e38f25/output/AndroidManifest.xml:26:9-47

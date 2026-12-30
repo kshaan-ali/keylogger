@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<items version="2" >
+
+    <item
+        is-multidex="false"
+        jar="/home/shaan-ali/.gradle/caches/modules-2/files-2.1/com.android.support.constraint/constraint-layout-solver/1.0.2/b9cd8fc6bd15cb915735d34535db30ece0c44603/constraint-layout-solver-1.0.2.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="25.0.2"
+        sha1="b9cd8fc6bd15cb915735d34535db30ece0c44603">
+        <dex dex="/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/pre-dexed/debug/constraint-layout-solver-1.0.2_31edf4935bd64aead8a983f13c6960a67605f7bd.jar" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/shaan-ali/.android/build-cache/6e15109aa275fcba76faf40c42f06f8b005dda8e/output/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="25.0.2"
+        sha1="052f5f840f21174a3ecf6544130194e2652cbb73">
+        <dex dex="/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/pre-dexed/debug/classes_fc26f567730572f09fb3aa3e1c2f99dfc2ed8869.jar" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/shaan-ali/.android/build-cache/02dcdc1b315670f5d3c3f43dd01bdf7ee3e38f25/output/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="25.0.2"
+        sha1="150252b33b00274cc868578ade018fda0d43a3eb">
+        <dex dex="/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/pre-dexed/debug/classes_01c5f5c1563f952cea07e8bf47f82244adbb401e.jar" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/shaan-ali/.android/build-cache/5a121a2fc531194b41c59f521f9d1dd605fd6c87/output/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="25.0.2"
+        sha1="6ef31f1555bb4cc513ec8d52711365a8b89f3600">
+        <dex dex="/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/pre-dexed/debug/classes_93e5d62a2a9af241e6566ee123f373ffa3e43b27.jar" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/shaan-ali/.android/build-cache/78f57305b65954def5b525db0e8913e349e47b4f/output/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="25.0.2"
+        sha1="4a26a1154d053ab11aaf4c3967c42a4d66390991">
+        <dex dex="/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/pre-dexed/debug/classes_ef08de6ac3c0fb6dd92cfad6f7cf4f04c939b20e.jar" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/shaan-ali/.android/build-cache/d3beb72a42a16adfff86c687d777435e545baa63/output/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="25.0.2"
+        sha1="efb8cb62d47d157c29d1521daac7eefd4cb881ee">
+        <dex dex="/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/pre-dexed/debug/classes_65e3f0bdda3be0455f2b6d8f614020852a33597b.jar" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/shaan-ali/.android/build-cache/3c555c14b1101d5bc05af6aa74da98af75340c8d/output/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="25.0.2"
+        sha1="45f697922e6f072daa12f8a2995dc77ab03c11da">
+        <dex dex="/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/pre-dexed/debug/classes_25314e5e77a6746a0b444dfde1ffe66f351dd998.jar" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/shaan-ali/.android/build-cache/342c51a3bc34b58be1e0784f113d9f3156cc5611/output/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="25.0.2"
+        sha1="d7c42c80f6509b9ea4db28ca7859ffae08ec5741">
+        <dex dex="/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/pre-dexed/debug/classes_adc014be5eea68152c19983ff63249939127ffa8.jar" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/shaan-ali/.android/build-cache/203096d4961038a015bc9b7c40a44b3ee501e16e/output/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="25.0.2"
+        sha1="da27a32db6af8954ee8061537c7d476fcb1df46f">
+        <dex dex="/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/pre-dexed/debug/classes_6768557787aff0f9bb8a162e102069f0a1061533.jar" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/shaan-ali/.gradle/caches/modules-2/files-2.1/com.android.support/support-annotations/25.3.1/bf8841d29fa39e077730e7a91222c2ce269fa7c9/support-annotations-25.3.1.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="25.0.2"
+        sha1="bf8841d29fa39e077730e7a91222c2ce269fa7c9">
+        <dex dex="/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/pre-dexed/debug/support-annotations-25.3.1_8ae5602c4f90efd64cecd9973f555448077d6f77.jar" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/shaan-ali/.android/build-cache/6162bbd327d177c78e75aa61dc7807a5899aba2a/output/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="25.0.2"
+        sha1="47635644d0d5c103c1dd8360549eb9ba3225c7d3">
+        <dex dex="/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/pre-dexed/debug/classes_e39d3f97013fd72a7d657e8e6e6a638ffca1cbb9.jar" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/shaan-ali/.android/build-cache/3288947e8eaa585bbd8bc614519b702a2b8349be/output/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="25.0.2"
+        sha1="44ee06abb66da30f5855e6bf54574e64cdcd982a">
+        <dex dex="/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/pre-dexed/debug/classes_0c01f7940bdba422cfd75f0d872643c68372abbd.jar" />
+    </item>
+
+</items>

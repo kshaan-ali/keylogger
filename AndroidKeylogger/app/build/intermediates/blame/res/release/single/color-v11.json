@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/res/merged/release/color-v11/abc_background_cache_hint_selector_material_dark.xml",
+        "source": "/home/shaan-ali/.android/build-cache/02dcdc1b315670f5d3c3f43dd01bdf7ee3e38f25/output/res/color-v11/abc_background_cache_hint_selector_material_dark.xml"
+    },
+    {
+        "merged": "/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/res/merged/release/color-v11/abc_background_cache_hint_selector_material_light.xml",
+        "source": "/home/shaan-ali/.android/build-cache/02dcdc1b315670f5d3c3f43dd01bdf7ee3e38f25/output/res/color-v11/abc_background_cache_hint_selector_material_light.xml"
+    }
+]

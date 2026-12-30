@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/res/merged/debug/drawable-v21/notification_action_background.xml",
+        "source": "/home/shaan-ali/.android/build-cache/02dcdc1b315670f5d3c3f43dd01bdf7ee3e38f25/output/res/drawable-v21/notification_action_background.xml"
+    },
+    {
+        "merged": "/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/res/merged/debug/drawable-v21/abc_btn_colored_material.xml",
+        "source": "/home/shaan-ali/.android/build-cache/02dcdc1b315670f5d3c3f43dd01bdf7ee3e38f25/output/res/drawable-v21/abc_btn_colored_material.xml"
+    },
+    {
+        "merged": "/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/res/merged/debug/drawable-v21/abc_action_bar_item_background_material.xml",
+        "source": "/home/shaan-ali/.android/build-cache/02dcdc1b315670f5d3c3f43dd01bdf7ee3e38f25/output/res/drawable-v21/abc_action_bar_item_background_material.xml"
+    },
+    {
+        "merged": "/home/shaan-ali/devs/Smart-Keylogger/AndroidKeylogger/app/build/intermediates/res/merged/debug/drawable-v21/abc_edit_text_material.xml",
+        "source": "/home/shaan-ali/.android/build-cache/02dcdc1b315670f5d3c3f43dd01bdf7ee3e38f25/output/res/drawable-v21/abc_edit_text_material.xml"
+    }
+]
